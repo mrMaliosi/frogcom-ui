@@ -1,0 +1,20 @@
+QMainWindow {
+    background-color: #0f2f1f;
+}
+
+QTreeView {
+    background-color: #163d2c;
+    color: #dfffe9;
+    selection-background-color: #2ecc71;
+}
+
+QPushButton {
+    background-color: #2ecc71;
+    color: black;
+    padding: 8px;
+    border-radius: 6px;
+}
+
+QPushButton:hover {
+    background-color: #27ae60;
+}
