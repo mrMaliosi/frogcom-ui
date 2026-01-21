@@ -29,8 +29,8 @@ class MainWindow(QMainWindow):
         self.tree.setColumnWidth(0, 400) # Установим ширину колонки "Name"
 
         # Промпт
-        self.filename_input = QLineEdit("prompt.py")
-        self.filename_input.setPlaceholderText("Имя файла (prompt.py)")
+        self.filename_input = QLineEdit("prompt.prompt")
+        self.filename_input.setPlaceholderText("Имя файла (prompt.prompt)")
 
         self.code_edit = QPlainTextEdit()
         self.code_edit.setPlaceholderText("Вставь код сюда…")
@@ -82,7 +82,7 @@ class MainWindow(QMainWindow):
             return
 
         if not filename:
-            filename = "prompt.txt"
+            filename = "prompt.prompt"
 
         try:
             result = send_prompt(code, filename)
