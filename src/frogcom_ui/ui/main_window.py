@@ -85,7 +85,7 @@ class MainWindow(QMainWindow):
             filename = "prompt.prompt"
 
         try:
-            result = send_prompt(code, filename)
+            result = send_prompt(code)
             QMessageBox.information(self, "frogcom", str(result))
         except Exception as e:
             QMessageBox.critical(self, "frogcom", str(e))
