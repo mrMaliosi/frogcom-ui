@@ -39,7 +39,7 @@ def send_prompt(prompt_text: str) -> GenerateResponse:
         f"{BACKEND_URL}/prompt",
         json=payload,
         headers={"Content-Type": "application/json"},
-        timeout=300,
+        timeout=600,
     )
     response.raise_for_status()
     return response.json()
